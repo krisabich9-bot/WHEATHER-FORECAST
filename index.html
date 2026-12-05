@@ -23,8 +23,8 @@
             
 
                  <div class="unit-toggle" role="group"arial-label="Temperature-unit">
-                 <button>id="btn-celsius" class="unit-btn active" type="button"</button>
-                 <button>id="btn-fahrenheit" class="unit-btn" type="button"</button>
+                 <button id="btn-celsius" class="unit-btn active" type="button">°C</button>
+                 <button id="btn-fahrenheit" class="unit-btn" type="button">°F</button>
                  </div>
 
             
@@ -33,9 +33,57 @@
 
                  </div>
             </div>
-         <div>
+         
 
         </header>
+
+        <main class ="container">
+            <!--Current Weather Banner-->
+        <section class = "current-weather-card" arial-labelledby="current-town-name">
+            <div class ="current-main">
+                <div class ="current-info">
+                    <span class = "badge">current condition</span>
+                    <h2 id ="current-town-name">Nairobi</h2>
+                    <p id ="current-condition" class ="condition-text">partly cloudy</p>
+
+
+                </div>
+
+            </div>
+            <div>
+                <div class ="current-temp-display">
+                    <span id = "current-icon" class="weather-icon-lg" arial-hidden="true">⛅</span>
+                    <span id ="current-temp" class="temp-lg">22℃</span>
+
+
+                </div>
+            </div>
+            <div class = "current-metrics">
+                <div class ="metric">
+                    <span class "metric-label">Humidity</span>
+                    <span id ="current-humidity" class="metric-value">62%</span>
+
+
+                </div>
+                <div class ="metric">
+                    <span class= "metric-label">Wind Speed</span>
+                    <span id ="current-wind" class ="metric-value">14 km/h</span>
+
+
+                </div>
+                <div class ="metric" >
+                    <span class ="metric-label">Elevation</span>
+                    <span id ="current-elevation" class ="metric-value">1795 m</span>
+                    
+
+                </div>
+
+            </div>
+
+        </section>
+
+        </main>
+
     </body>
 
 </html>
