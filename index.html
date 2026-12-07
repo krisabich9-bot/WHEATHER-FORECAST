@@ -82,7 +82,94 @@
 
         </section>
 
+        <!--3-Day Highlight Forecast Cards-->
+        <section class ="forecast-section" aria-labelledby="cards-heading">
+            <h2 id="cards-heading" class="section-title">3-Day Outlook</h>
+                <div id ="forecast-cards-container" class="cards-grid">
+                    <!--Population dynamically via JS-->
+
+
+                </div>
+
+        </section>
+
+        <!--7-Day Weekly Forecast Table-->
+        <section class="weekly-section" aria-labelledby="table-heading">
+            <h2 id="table-heading" class="section-title">7-Day Weekly Forecast</h2>
+            <div class="table-wrapper">
+                <table class="weekly-table">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Condition</th>
+                            <th>Rain Chance</th>
+                            <th>Low</th>
+                            <th>High</th>
+
+
+                        </tr>
+                    </thead>
+                    <tbody id="weekly-table-body">
+                        <!--Populated dynamically via JS-->
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+            
+        
+            
+
+        </section>
+
+        <!--Feedback Form-->
+        <section class="feedback-section"aria-labelledby="feedback-heading">
+            <h2 id ="feedback-heading" class="section-title">Report Local Weather/ Feedback</h2>
+            <form id ="feedback-form" class="feedback-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for ="user-name">Your Name</label>
+                        <input type="text" id="user-name" name="userName"Placeholder="e.g., Wanjiku Kamau" required</input>
+
+
+                    </div>
+                    <div class ="form-group">
+                        <label for ="feedback-town">Town observed</label>
+                        <section id ="feedback-town" name="feedbackTown" required>
+                            <!--Populated dynamically via JS-->
+                            </section>
+
+                    </div>
+
+                </div>
+                <div class ="form-group">
+                    <label for="feedback-message">observation or Dashboard Feedback</label>
+                    <textarea id ="feedback-message" name="feedbackMessage"rows="3" placeholder ="Share current weather accuracy or suggestions... " required></textarea>
+
+
+
+                </div>
+                <button type ="submit" class ="submit-btn">Submit Feedback</button>
+                <p id ="feedback-status" class ="feedback-status" role="status" aria-live="polite"></p>
+
+
+            </form>
+        </section>
+     
+
         </main>
+
+        <footer class="app-footer">
+            <p>Group 37 &bull; Kenyan Towns Static Weather Dashboard</p>
+
+
+        </footer>
+
+        <script src="script.js">
+
+        </script>
 
     </body>
 
