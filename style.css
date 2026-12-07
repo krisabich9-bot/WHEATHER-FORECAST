@@ -1,0 +1,55 @@
+CSS
+:root {
+    --primary: #0f4c81;
+    --primary-light: #1e6bb8;
+    --accent: #e67e22;
+    --bg: #f3f6fa;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --radius: 12px;
+    --shadow: 0 4px 12px rgba(15, 76, 129, 0.08);
+
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg);
+    color: var(--text-main);
+    line-height: 1.5;
+
+
+}
+/* Header */.app-header {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+}
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+
+}
+.app-header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+
+}
+.subtitle {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
