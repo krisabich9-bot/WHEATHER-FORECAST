@@ -53,3 +53,102 @@ body {
     font-size: 0.9rem;
     opacity: 0.85;
 }
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+}
+.control-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+
+}
+select {
+    padding: 0.5rem 0.75rem;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    color: var(--text-main);
+    cursor: pointer;
+
+
+}
+.unit-btn {
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    padding: 0.4rem 0.85rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+
+}
+.unit-btn. active {
+    background: #ffffff;
+    color: var(--primary);
+
+}
+/* Main Container */. container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+.section-title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+    border-left: 4px solid var(--accent);
+    padding-left: 0.65rem;
+    
+}
+/* Current Weather Card */. current-weather-card {
+    background: vr(--card-bg);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+
+
+}
+.current-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border);
+
+}
+.badge {
+    display: inline-block;
+    background: #e0f2fe;
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: upperccase;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.4rem;
+
+
+
+}
+.current-info h2 {
+    font-size: 2rem;
+    line-height:1.2;
+
+
+}
+.condition-text {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    
+}
