@@ -152,3 +152,64 @@ select {
     color: var(--text-muted);
     
 }
+.current-temp-display {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.weather-icon-1g {
+    font-size: 3.5rem;
+}
+.temp-1g {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--primary);
+
+}
+.current-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    padding-top: 1.25rem;
+
+}
+.metric {
+    display: flex;
+    flex-direction: column;
+}
+.metric-label {
+    font-size: 0,85rem;
+    color: var(--text-muted);
+
+}
+.metric-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+
+}
+/* 3-Day Forecast Cards */. cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 1.25rem;
+
+}
+.forecast-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 1,25rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    text-align: center;
+    transition: transform 0.2s ease;
+
+}
+.forecast-card:hover {
+    transform: translateY(-3px);
+
+}
+.card-day {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--primary);
+    
+}
