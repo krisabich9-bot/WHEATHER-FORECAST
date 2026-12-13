@@ -1,367 +1,375 @@
-CSS
 :root {
-    --primary: #0f4c81;
-    --primary-light: #1e6bb8;
-    --accent: #e67e22;
-    --bg: #f3f6fa;
-    --card-bg: #ffffff;
-    --text-main: #1e293b;
-    --text-muted: #64748b;
-    --border: #e2e8f0;
-    --radius: 12px;
-    --shadow: 0 4px 12px rgba(15, 76, 129, 0.08);
-
+  --primary: #0f4c81;
+  --primary-light: #1e6bb8;
+  --accent: #e67e22;
+  --bg: #f3f6fa;
+  --card-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(15, 76, 129, 0.08);
 }
+
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
+
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: var(--bg);
-    color: var(--text-main);
-    line-height: 1.5;
-
-
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.5;
 }
-/* Header */.app-header {
-    background: linear-gradient(135deg, var(--primary), var(--primary-light));
-    color: #ffffff;
-    padding: 1.5rem 1rem;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 
+/* Header */
+.app-header {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #ffffff;
+  padding: 1.5rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
+
 .header-content {
-    max-width: 1000px;
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-
-
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
 }
+
 .app-header h1 {
-    font-size: 1.6rem;
-    font-weight: 700;
-
+  font-size: 1.6rem;
+  font-weight: 700;
 }
+
 .subtitle {
-    font-size: 0.9rem;
-    opacity: 0.85;
+  font-size: 0.9rem;
+  opacity: 0.85;
 }
-.control-group {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
 
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
-.control-group label {
-    font-size: 0.9rem;
-    font-weight: 600;
 
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
+
+.controls-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
 select {
-    padding: 0.5rem 0.75rem;
-    border-radius: 9px;
-    border: 1px solid var(--border);
-    font-size: 0.95rem;
-    background-color: #ffffff;
-    color: var(--text-main);
-    cursor: pointer;
-
-
+  padding: 0.5rem 0.75rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  color: var(--text-main);
+  cursor: pointer;
 }
+
+.unit-toggle {
+  display: flex;
+  gap: 0.25rem;
+}
+
 .unit-btn {
-    border: none;
-    background: transparent;
-    color: #ffffff;
-    padding: 0.4rem 0.85rem;
-    font-weight: 700;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: background 0.2s, color 0.2s;
-
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  padding: 0.4rem 0.85rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
 }
-.unit-btn. active {
-    background: #ffffff;
-    color: var(--primary);
 
+.unit-btn.active {
+  background: #ffffff;
+  color: var(--primary);
 }
-/* Main Container */. container {
-    max-width: 1000px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
 
+/* Main container */
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
+
 .section-title {
-    font-size: 1.2rem;
-    margin-bottom: 1rem;
-    color: var(--primary);
-    border-left: 4px solid var(--accent);
-    padding-left: 0.65rem;
-    
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  border-left: 4px solid var(--accent);
+  padding-left: 0.65rem;
 }
-/* Current Weather Card */. current-weather-card {
-    background: vr(--card-bg);
-    border-radius: var(--radius);
-    padding: 1.75rem;
-    box-shadow: var(--shadow);
-    border: 1px solid var(--border);
 
-
+/* Current weather card */
+.current-weather-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
 }
+
 .current-main {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-    padding-bottom: 1.25rem;
-    border-bottom: 1px solid var(--border);
-
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
 }
+
 .badge {
-    display: inline-block;
-    background: #e0f2fe;
-    color: var(--primary);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: upperccase;
-    padding: 0.25rem 0.6rem;
-    border-radius: 999px;
-    margin-bottom: 0.4rem;
-
-
-
+  display: inline-block;
+  background: #e0f2fe;
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.4rem;
 }
+
 .current-info h2 {
-    font-size: 2rem;
-    line-height:1.2;
-
-
+  font-size: 2rem;
+  line-height: 1.2;
 }
+
 .condition-text {
-    font-size: 1.1rem;
-    color: var(--text-muted);
-    
+  font-size: 1.1rem;
+  color: var(--text-muted);
 }
+
 .current-temp-display {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
-.weather-icon-1g {
-    font-size: 3.5rem;
-}
-.temp-1g {
-    font-size: 3rem;
-    font-weight: 800;
-    color: var(--primary);
 
+.weather-icon-lg {
+  font-size: 3.5rem;
 }
+
+.temp-lg {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
 .current-metrics {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 1rem;
-    padding-top: 1.25rem;
-
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  padding-top: 1.25rem;
 }
+
 .metric {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
+
 .metric-label {
-    font-size: 0,85rem;
-    color: var(--text-muted);
-
+  font-size: 0.85rem;
+  color: var(--text-muted);
 }
+
 .metric-value {
-    font-size: 1.1rem;
-    font-weight: 700;
-
+  font-size: 1.1rem;
+  font-weight: 700;
 }
-/* 3-Day Forecast Cards */. cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
-    gap: 1.25rem;
 
+/* 3-day forecast cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
 }
+
 .forecast-card {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    padding: 1,25rem;
-    box-shadow: var(--shadow);
-    border: 1px solid var(--border);
-    text-align: center;
-    transition: transform 0.2s ease;
-
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  text-align: center;
+  transition: transform 0.2s ease;
 }
+
 .forecast-card:hover {
-    transform: translateY(-3px);
-
+  transform: translateY(-3px);
 }
+
 .card-day {
-    font-weight: 700;
-    font-size: 1.05rem;
-    color: var(--primary);
-    
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--primary);
 }
+
 .card-icon {
-    font-size: 2.5rem;
-    margin: 0.65rem 0;
-    display: block;
-
+  font-size: 2.5rem;
+  margin: 0.65rem 0;
+  display: block;
 }
+
 .card-condition {
-    font0size: 0.95rem;
-    color: var(--text-muted);
-    margin-bottom: 0.75rem;
-
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
 }
+
 .card-temps {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    font-weight: 700;
-
-
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-weight: 700;
 }
-.tem-high {
-    color: var(--accent);
 
+.temp-high {
+  color: var(--accent);
 }
+
 .temp-low {
-    color: var(--text-muted);
-
+  color: var(--text-muted);
 }
-/* Weekly Table */ table-wrapper {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    border: 1px solid var(--border);
-    overflow-x: auto;
-    
 
+/* Weekly table */
+.table-wrapper {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  overflow-x: auto;
 }
+
 .weekly-table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
 }
-.weekly-table th,.weekly-table td {
-    padding: 0.9rem 1.25rem;
-    border-bottom: 1px solid var(--border);
 
-
-
+.weekly-table th,
+.weekly-table td {
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--border);
 }
+
 .weekly-table th {
-    background-color: #f8fafc;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    letter-spacing: 0.03em;
-
-
+  background-color: #f8fafc;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
 }
+
 .weekly-table tbody tr:last-child td {
-    border-bottom: none;
-
+  border-bottom: none;
 }
+
 .weekly-table tbody tr:hover {
-    background-color: #f1f5f9;
-
+  background-color: #f1f5f9;
 }
+
 .table-condition {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
-/* Feedback Form */.feedback-form {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    padding: 1.5rem;
-    box-shadow: var(--shadow);
-    border: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
 
-
-
-
+/* Feedback form */
+.feedback-form {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
+
 .form-row {
-    display:grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap:1rem;
-
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
 }
+
 .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
-
-
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
 }
-.form-group  label {
-    font-size: 0.9rem;
-    font-weight: 600;
 
-
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
 }
-input[type="text"], textarea,.feedback-form select {
-    padding:0.65rem 0.75rem;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 0.95rem;
 
-
+input[type="text"],
+textarea,
+.feedback-form select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
 }
-input:focus,textarea:focus,
+
+input:focus,
+textarea:focus,
 select:focus {
-    outline: 2px solid var(--primary-light);
-    border-color: transparent;
-
-
+  outline: 2px solid var(--primary-light);
+  border-color: transparent;
 }
+
 .submit-btn {
-    align-self: flex-start;
-    background-color: var(--primary);
-    color:#ffffff;
-    border: none;
-    padding: 0.7rem 1.4rem;
-    border-radius: 8px;
-    font-size: 0.95rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.2s;
-
+  align-self: flex-start;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
 }
+
 .submit-btn:hover {
-    background-color: var(--primary-light);
-
-
+  background-color: var(--primary-light);
 }
+
 .feedback-status {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #15803d;
-
+  min-height: 1.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #15803d;
 }
-/* Footer */.app-footer {
-    text-align: center;
-    padding: 1.5rem;
-    color: var(--text-muted);
-    font-size: 0.85rem;
+
+/* Footer */
+.app-footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
 }

@@ -1,176 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8"/>
-        <meta name="viewport" content="width=width-device, intial-scale=1.0"/>
-        <title>KENYA WHEATHER DASHBOARD -GROUP 37</title>
-        <link rel="stylesheet" href="style.css"/>
-    </head>
-    <body>
-        <header class ="app-header">
-            <div class="header-content">
-                <div>
-                    <h1>KENYA WEATHER DASHBOARD</h1>
-                    <P class="subtitle">Regional Forecast &amp; Weekly Outlook</P>
-                 </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kenya Weather Dashboard - Group 37</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-                 <div class="controls">
-                 <div class="controls-group">
-                    <label for="town-select">Select Town:</label>
-                    <select id="town-select"arial-label="Select Kenya Town"></select>
-                 </div>
+  <body>
+    <header class="app-header">
+      <div class="header-content">
+        <div>
+          <h1>Kenya Weather Dashboard</h1>
+          <p class="subtitle">Regional Forecast &amp; Weekly Outlook</p>
+        </div>
 
-            
+        <div class="controls">
+          <div class="controls-group">
+            <label for="town-select">Select Town:</label>
+            <select id="town-select" aria-label="Select Kenya town"></select>
+          </div>
 
-                 <div class="unit-toggle" role="group"arial-label="Temperature-unit">
-                 <button id="btn-celsius" class="unit-btn active" type="button">°C</button>
-                 <button id="btn-fahrenheit" class="unit-btn" type="button">°F</button>
-                 </div>
+          <div class="unit-toggle" role="group" aria-label="Temperature unit">
+            <button id="btn-celsius" class="unit-btn active" type="button">°C</button>
+            <button id="btn-fahrenheit" class="unit-btn" type="button">°F</button>
+          </div>
+        </div>
+      </div>
+    </header>
 
-            
-                
-        
+    <main class="container">
+      <section class="current-weather-card" aria-labelledby="current-town-name">
+        <div class="current-main">
+          <div class="current-info">
+            <span class="badge">Current condition</span>
+            <h2 id="current-town-name">Nairobi</h2>
+            <p id="current-condition" class="condition-text">Partly Cloudy</p>
+          </div>
 
-                 </div>
+          <div class="current-temp-display">
+            <span id="current-icon" class="weather-icon-lg" aria-hidden="true">⛅</span>
+            <span id="current-temp" class="temp-lg">22°C</span>
+          </div>
+        </div>
+
+        <div class="current-metrics">
+          <div class="metric">
+            <span class="metric-label">Humidity</span>
+            <span id="current-humidity" class="metric-value">62%</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Wind Speed</span>
+            <span id="current-wind" class="metric-value">14 km/h</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Elevation</span>
+            <span id="current-elevation" class="metric-value">1,795 m</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="forecast-section" aria-labelledby="cards-heading">
+        <h2 id="cards-heading" class="section-title">3-Day Outlook</h2>
+        <div id="forecast-cards-container" class="cards-grid">
+          <!-- Populated dynamically via JavaScript -->
+        </div>
+      </section>
+
+      <section class="weekly-section" aria-labelledby="table-heading">
+        <h2 id="table-heading" class="section-title">7-Day Weekly Forecast</h2>
+        <div class="table-wrapper">
+          <table class="weekly-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Condition</th>
+                <th>Rain Chance</th>
+                <th>Low</th>
+                <th>High</th>
+              </tr>
+            </thead>
+            <tbody id="weekly-table-body">
+              <!-- Populated dynamically via JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="feedback-section" aria-labelledby="feedback-heading">
+        <h2 id="feedback-heading" class="section-title">Report Local Weather / Feedback</h2>
+        <form id="feedback-form" class="feedback-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="user-name">Your Name</label>
+              <input
+                type="text"
+                id="user-name"
+                name="userName"
+                placeholder="e.g., Wanjiku Kamau"
+                required
+              />
             </div>
-         
 
-        </header>
-
-        <main class ="container">
-            <!--Current Weather Banner-->
-        <section class = "current-weather-card" arial-labelledby="current-town-name">
-            <div class ="current-main">
-                <div class ="current-info">
-                    <span class = "badge">current condition</span>
-                    <h2 id ="current-town-name">Nairobi</h2>
-                    <p id ="current-condition" class ="condition-text">partly cloudy</p>
-
-
-                </div>
-
+            <div class="form-group">
+              <label for="feedback-town">Town Observed</label>
+              <select id="feedback-town" name="feedbackTown" required>
+                <!-- Populated dynamically via JavaScript -->
+              </select>
             </div>
-            <div>
-                <div class ="current-temp-display">
-                    <span id = "current-icon" class="weather-icon-lg" arial-hidden="true">⛅</span>
-                    <span id ="current-temp" class="temp-lg">22℃</span>
+          </div>
 
+          <div class="form-group">
+            <label for="feedback-message">Observation or Dashboard Feedback</label>
+            <textarea
+              id="feedback-message"
+              name="feedbackMessage"
+              rows="3"
+              placeholder="Share current weather accuracy or suggestions..."
+              required
+            ></textarea>
+          </div>
 
-                </div>
-            </div>
-            <div class = "current-metrics">
-                <div class ="metric">
-                    <span class "metric-label">Humidity</span>
-                    <span id ="current-humidity" class="metric-value">62%</span>
+          <button type="submit" class="submit-btn">Submit Feedback</button>
+          <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
 
+    <footer class="app-footer">
+      <p>Group 37 &bull; Kenyan Towns Static Weather Dashboard</p>
+    </footer>
 
-                </div>
-                <div class ="metric">
-                    <span class= "metric-label">Wind Speed</span>
-                    <span id ="current-wind" class ="metric-value">14 km/h</span>
-
-
-                </div>
-                <div class ="metric" >
-                    <span class ="metric-label">Elevation</span>
-                    <span id ="current-elevation" class ="metric-value">1795 m</span>
-                    
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!--3-Day Highlight Forecast Cards-->
-        <section class ="forecast-section" aria-labelledby="cards-heading">
-            <h2 id="cards-heading" class="section-title">3-Day Outlook</h>
-                <div id ="forecast-cards-container" class="cards-grid">
-                    <!--Population dynamically via JS-->
-
-
-                </div>
-
-        </section>
-
-        <!--7-Day Weekly Forecast Table-->
-        <section class="weekly-section" aria-labelledby="table-heading">
-            <h2 id="table-heading" class="section-title">7-Day Weekly Forecast</h2>
-            <div class="table-wrapper">
-                <table class="weekly-table">
-                    <thead>
-                        <tr>
-                            <th>Day</th>
-                            <th>Condition</th>
-                            <th>Rain Chance</th>
-                            <th>Low</th>
-                            <th>High</th>
-
-
-                        </tr>
-                    </thead>
-                    <tbody id="weekly-table-body">
-                        <!--Populated dynamically via JS-->
-
-
-                    </tbody>
-
-                </table>
-
-            </div>
-            
-        
-            
-
-        </section>
-
-        <!--Feedback Form-->
-        <section class="feedback-section"aria-labelledby="feedback-heading">
-            <h2 id ="feedback-heading" class="section-title">Report Local Weather/ Feedback</h2>
-            <form id ="feedback-form" class="feedback-form">
-                <div class="form-row">
-                    <div class="form-group">
-                        <label for ="user-name">Your Name</label>
-                        <input type="text" id="user-name" name="userName"Placeholder="e.g., Wanjiku Kamau" required</input>
-
-
-                    </div>
-                    <div class ="form-group">
-                        <label for ="feedback-town">Town observed</label>
-                        <section id ="feedback-town" name="feedbackTown" required>
-                            <!--Populated dynamically via JS-->
-                            </section>
-
-                    </div>
-
-                </div>
-                <div class ="form-group">
-                    <label for="feedback-message">observation or Dashboard Feedback</label>
-                    <textarea id ="feedback-message" name="feedbackMessage"rows="3" placeholder ="Share current weather accuracy or suggestions... " required></textarea>
-
-
-
-                </div>
-                <button type ="submit" class ="submit-btn">Submit Feedback</button>
-                <p id ="feedback-status" class ="feedback-status" role="status" aria-live="polite"></p>
-
-
-            </form>
-        </section>
-     
-
-        </main>
-
-        <footer class="app-footer">
-            <p>Group 37 &bull; Kenyan Towns Static Weather Dashboard</p>
-
-
-        </footer>
-
-        <script src="script.js">
-
-        </script>
-
-    </body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
